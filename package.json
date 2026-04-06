@@ -1,0 +1,22 @@
+{
+  "name": "finance-app",
+  "version": "1.0.0",
+  "description": "Full stack finance app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "install-server": "npm install --prefix backend",
+    "install-client": "npm install --prefix frontend",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "server": "npm run backend",
+    "client": "npm run frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
